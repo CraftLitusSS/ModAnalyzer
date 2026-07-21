@@ -1,0 +1,28 @@
+[package]
+name = "litus"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = "0.4.45"
+colored = "3.1.1"
+eframe = "0.29"
+egui = "0.29"
+egui_extras = "0.29"
+fs2 = "0.4.3"
+hex = "0.4.3"
+image = { version = "0.25.10", features = ["jpeg", "png"] }
+poll-promise = "0.3.0"
+regex = "1.13.1"
+reqwest = { version = "0.13.4", features = ["json"] }
+rfd = "0.14"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.151"
+sha1 = "0.11.0"
+simple_asn1 = "0.6.4"
+sysinfo = "0.39.6"
+tokio = { version = "1.53.1", features = ["macros", "rt-multi-thread"] }
+zip = "8.6.0"
+
+[build-dependencies]
+winres = "0.1.12"
